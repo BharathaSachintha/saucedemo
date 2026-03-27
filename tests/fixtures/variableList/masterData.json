@@ -1,0 +1,19 @@
+{
+    "CheckoutPage":{
+        "thankYouMessage": "Thank you for your order!",
+        "checkoutCompleteMessage": "Checkout: Complete!"
+    },
+    "logs":{
+        "eyesCartPageItems":"Cart page with item",
+        "eyesCheckoutStepOne":"Checkout step one",
+        "eyesCheckoutStepTwo":"Checkout step two",
+        "eyesCheckoutCompletePage":"Checkout complete page",
+        "eyesInventoryPage":"Inventory page after login",
+        "eyesInventoryPageAfterAddingItem":"Product details page",
+        "eyesCartPageMultipleItems":"Cart page with multiple items",
+        "eyesCartPageWithItem":"Cart page with item"
+    },
+    "Pages":{
+        "ProductPageTitle":"Products"
+    }
+}

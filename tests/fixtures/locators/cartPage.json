@@ -1,0 +1,8 @@
+{
+    "checkout": "[data-test=\"checkout\"]",
+    "backpackInCart": ".inventory_item_name",
+    "quantity": ".cart_quantity",
+    "price": ".inventory_item_price",
+    "continueShopping": "[data-test=\"continue-shopping\"]",
+    "total": ".summary_total_label"
+}

@@ -1,0 +1,9 @@
+{
+    "backpackAddToCart": "[data-test=\"add-to-cart-sauce-labs-backpack\"]",
+    "backpackLink": "[data-test=\"item-4-title-link\"]",
+    "productDetailsAddToCart": "[data-test=\"add-to-cart\"]",
+    "continueShopping": "[data-test=\"continue-shopping\"]",
+    "cartIcon": ".shopping_cart_link",
+    "cartBadge": ".shopping_cart_badge",
+    "inventoryItem": ".inventory_item"
+}

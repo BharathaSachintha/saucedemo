@@ -1,0 +1,11 @@
+{
+    "firstName": "[data-test=\"firstName\"]",
+    "lastName": "[data-test=\"lastName\"]",
+    "postalCode": "[data-test=\"postalCode\"]",
+    "continue": "[data-test=\"continue\"]",
+    "finish": "[data-test=\"finish\"]",
+    "thankYou": ".complete-header",
+    "checkoutComplete": ".title",
+    "thankYouMessage": ".complete-header",
+    "checkoutCompleteMessage": ".title"
+}
